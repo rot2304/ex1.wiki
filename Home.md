@@ -17,6 +17,5 @@ http://www.carine.co.il/page_548
 * מכניסים את הביסקוויט הרטוב לתוך הקרם, עד שהוא נוגע בתחתית התבנית.
 * ממשיכים באותו אופן עד שהתבנית מלאה בשורות צפופות של ביסקוויטים רטובים. מורחים מלמעלה את הקרם ששמרנו בצד, לכיסוי מלא של הביסקוויטים.
 * מקפיאים את העוגה למשך הלילה. הופכים על מגש ומסירים את התבנית. מגררים שוקולד בפומפייה מעל העוגה. חותכים פרוסה מכל קצה של העוגה כדי לחשוף את דוגמת הזברה. מפשירים שעה במקרר ומגישים קר. 
-
-![](https://www.google.co.il/search?q=%D7%A2%D7%95%D7%92%D7%AA+%D7%96%D7%91%D7%A8%D7%94&biw=1920&bih=985&tbm=isch&imgil=i4-UWFNhoNbtYM%253A%253BZi47zuByuqYGNM%253Bhttp%25253A%25252F%25252Fwww.carine.co.il%25252Fpage_548&source=iu&pf=m&fir=i4-UWFNhoNbtYM%253A%252CZi47zuByuqYGNM%252C_&usg=__PxkQXAN94xM28IXgmi2TPZ8cyqY%3D&ved=0ahUKEwiDm7PM9sLLAhXCpnIKHTqMAp8QyjcILA&ei=bR_oVsOwH8LNygO6mIr4CQ#imgrc=i4-UWFNhoNbtYM%3A)
+![](http://images.saloona.co.il/alonazohar/files/2014/12/ntiovs85quwfm3nj0ahw.jpg)
 
